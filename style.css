@@ -1,0 +1,77 @@
+.container{
+    grid-template-columns: 300px 300px 300px 300px 300px;
+    display: grid;
+    background-color: #f9fafb;
+     grid-template-rows:210px 210px 210px 210px 210px ;
+    grid-template-areas:
+  "header header header header header"
+  "nav_a nav_b nav_c nav_d nav_e"
+  "main main main aside aside_1"
+  "footer footer footer footer footer";
+height: 100vh;
+   
+    }
+.header{
+  grid-area: header;
+background-color:#aab8da ;
+text-align: center;
+}
+
+.nav_a{
+  grid-area: nav_a;
+  background-color:#3d4c70 ;
+  text-align: center;
+}
+
+.nav_b{
+  grid-area: nav_b;
+  background-color:#4f618b ;
+  text-align: center;
+}
+.nav_c{
+  grid-area:nav_c ;
+  background-color:#5a6b94 ;
+  text-align: center;
+}
+.nav_d{
+  grid-area:nav_d ;
+  background-color:#6d7fa7 ;
+  text-align: center;
+}
+.nav_e{
+  grid-area:nav_e ;
+  background-color:#4e608a ;
+  text-align: center;
+}
+
+.main{
+grid-area:main ;
+  background-color:#647bb3 ;
+  text-align: center;
+
+}
+
+.aside{
+grid-area: aside ;
+  background-color:#5a688b ;
+  text-align: center;
+
+
+}
+
+.aside_1{
+grid-area: aside_1 ;
+  background-color:#445170 ;
+  text-align: center;
+
+
+}
+.footer{
+  grid-area:footer ;
+  background-color:#202841 ;
+  text-align: center;
+}
+
+
+
+    
